@@ -57,3 +57,9 @@ Target Selling Price = (COGS + Fixed Platform Fee) / (1 - Platform Fee % - Targe
 - [Etsy Laser Cut Profit Calculator](https://250047749.xyz/etsy-laser-cut-profit-calculator/)
 - [Laser Engraved Tumbler Pricing Calculator](https://250047749.xyz/laser-engraved-tumbler-pricing-calculator/)
 - [Fiber Laser Metal Engraving Cost Calculator](https://250047749.xyz/fiber-laser-metal-engraving-cost-calculator/)
+
+## Free CC0 3mm Laser Kerf Test Gauge SVG (xTool / LightBurn / Glowforge)
+
+- **Direct Repo SVG File:** [downloads/kerfquote-3mm-kerf-test-gauge.svg](downloads/kerfquote-3mm-kerf-test-gauge.svg) (CC0 100×55 mm vector gauge with 2.70–3.00 mm slots, 10 mm square/circle check, and 50 mm score scale)
+- **Interactive Download & Guide (EN):** https://250047749.xyz/free-laser-kerf-test-svg/
+- **Interaktive Vorlage & Anleitung (DE):** https://250047749.xyz/de/free-laser-kerf-test-svg/
