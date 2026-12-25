@@ -63,3 +63,4 @@ Target Selling Price = (COGS + Fixed Platform Fee) / (1 - Platform Fee % - Targe
 - **Direct Repo SVG File:** [downloads/kerfquote-3mm-kerf-test-gauge.svg](downloads/kerfquote-3mm-kerf-test-gauge.svg) (CC0 100×55 mm vector gauge with 2.70–3.00 mm slots, 10 mm square/circle check, and 50 mm score scale)
 - **Interactive Download & Guide (EN):** https://250047749.xyz/free-laser-kerf-test-svg/
 - **Interaktive Vorlage & Anleitung (DE):** https://250047749.xyz/de/free-laser-kerf-test-svg/
+- **Material Power & Speed Test Grid SVG (110×85 mm, Color-Coded Layers):** [downloads/kerfquote-laser-material-test-grid.svg](downloads/kerfquote-laser-material-test-grid.svg) · [Interactive Download & Guide (EN)](https://250047749.xyz/free-laser-material-test-grid-svg/) · [Interaktive Vorlage & Anleitung (DE)](https://250047749.xyz/de/free-laser-material-test-grid-svg/)
