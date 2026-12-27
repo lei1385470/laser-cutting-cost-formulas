@@ -58,6 +58,16 @@ Target Selling Price = (COGS + Fixed Platform Fee) / (1 - Platform Fee % - Targe
 - [Laser Engraved Tumbler Pricing Calculator](https://250047749.xyz/laser-engraved-tumbler-pricing-calculator/)
 - [Fiber Laser Metal Engraving Cost Calculator](https://250047749.xyz/fiber-laser-metal-engraving-cost-calculator/)
 
+## Deutsch / DACH: Laserschneiden & Lasergravur Kosten berechnen
+
+Kostenlose browserbasierte Kalkulatoren für Laser-Workshops im DACH-Raum (EUR, DIN A4 PDF-Angebot, MwSt. & 0°/90°-Verschnittoptimierung, 100 % lokal ohne Datei-Upload):
+
+- [Laserschneiden Kosten berechnen (SVG/DXF & 0°/90° Nesting)](https://250047749.xyz/de/laser-cutting-cost-calculator/)
+- [xTool Preisrechner (P2, S1, F1 Ultra, F1 & D1 Pro)](https://250047749.xyz/de/xtool-pricing-calculator/)
+- [Lasergravur Kosten berechnen (EUR & MwSt.)](https://250047749.xyz/de/laser-engraving-pricing-calculator/)
+- [LightBurn Alt+P Kostenrechner](https://250047749.xyz/de/lightburn-job-cost-calculator/)
+- [DXF-Schnittlänge & CAD-Kostenrechner](https://250047749.xyz/de/dxf-cut-length-cost-estimator/)
+
 ## Free CC0 3mm Laser Kerf Test Gauge SVG (xTool / LightBurn / Glowforge)
 
 - **Direct Repo SVG File:** [downloads/kerfquote-3mm-kerf-test-gauge.svg](downloads/kerfquote-3mm-kerf-test-gauge.svg) (CC0 100×55 mm vector gauge with 2.70–3.00 mm slots, 10 mm square/circle check, and 50 mm score scale)
